@@ -9,6 +9,7 @@ Honeytokens, breadcrumbs, canaries, and deception-based detection techniques.
 | [0x4D31/honeybits](https://github.com/0x4D31/honeybits) | 277 | Go | Spread breadcrumbs & honeytokens across systems to lure attackers |
 | [0x4D31/honeyLambda](https://github.com/0x4D31/honeyLambda) | 525 | Python | Serverless URL honeytoken creator on AWS Lambda + API Gateway |
 | [spacesiren/spacesiren](https://github.com/spacesiren/spacesiren) | 321 | Python | Honey token manager and alert system for AWS |
+| [SilentMesh-Systems/Lure](https://github.com/SilentMesh-Systems/Lure) | 9 | Python | Self-hosted credential honeytokens that alert when a planted credential is used |
 
 ## Deception Detection
 
